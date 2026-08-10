@@ -29,7 +29,7 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-app.UseAuthorization();
+app.UseAuthorization();wq
 
 app.MapControllerRoute(
     name: "default",

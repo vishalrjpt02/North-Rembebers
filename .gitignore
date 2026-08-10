@@ -28,3 +28,88 @@ hs_err_pid*
 /C Sparp OnePage ConsoleBased App
 /JuiceShopEntity/obj
 /BankTrasections
+CAFE_Coffee_Day/CCD EnitityLayer/obj/CCD EnitityLayer.csproj.nuget.dgspec.json
+CAFE_Coffee_Day/CCD EnitityLayer/obj/CCD EnitityLayer.csproj.nuget.g.props
+CAFE_Coffee_Day/CCD EnitityLayer/obj/CCD EnitityLayer.csproj.nuget.g.targets
+CAFE_Coffee_Day/CCD EnitityLayer/obj/project.assets.json
+CAFE_Coffee_Day/CCD EnitityLayer/obj/project.nuget.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/project.packagespec.json
+CAFE_Coffee_Day/CCD EnitityLayer/obj/rider.project.model.nuget.info
+CAFE_Coffee_Day/CCD EnitityLayer/obj/rider.project.restore.info
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.AssemblyInfo.cs
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.AssemblyInfoInputs.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.assets.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.csproj.AssemblyReference.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.csproj.FileListAbsolute.txt
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.GeneratedMSBuildEditorConfig.editorconfig
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.GlobalUsings.g.cs
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.AssemblyInfo.cs
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.AssemblyInfoInputs.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.assets.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.csproj.AssemblyReference.cache
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.csproj.FileListAbsolute.txt
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.GeneratedMSBuildEditorConfig.editorconfig
+CAFE_Coffee_Day/CCD EnitityLayer/obj/Debug/net8.0/CCD EnitityLayer.GlobalUsings.g.cs
+CAFE_Coffee_Day/CCD DataAccessLayer/obj/Debug/net8.0/CCD_DataAccessLayer.AssemblyInfo.cs
+CAFE_Coffee_Day/CCD DataAccessLayer/obj/Debug/net8.0/CCD_DataAccessLayer.AssemblyInfoInputs.cache
+CAFE_Coffee_Day/CCD DataAccessLayer/obj/Debug/net8.0/CCD_DataAccessLayer.assets.cache
+CAFE_Coffee_Day/CCD DataAccessLayer/obj/Debug/net8.0/CCD_DataAccessLayer.csproj.AssemblyReference.cache
+CAFE_Coffee_Day/CCD DataAccessLayer/obj/Debug/net8.0/CCD_DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+CAFE_Coffee_Day/CCD DataAccessLayer/obj/Debug/net8.0/CCD_DataAccessLayer.GlobalUsings.g.cs
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.AssemblyInfo.cs
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.AssemblyInfoInputs.cache
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.assets.cache
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.csproj.AssemblyReference.cache
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.GlobalUsings.g.cs
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/.idea/.idea.Cafe Coffee DAY  Billing App/.idea/.gitignore
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/.idea/.idea.Cafe Coffee DAY  Billing App/.idea/encodings.xml
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/.idea/.idea.Cafe Coffee DAY  Billing App/.idea/indexLayout.xml
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/.idea/.idea.Cafe Coffee DAY  Billing App/.idea/vcs.xml
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.AssemblyInfo.cs
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.AssemblyInfoInputs.cache
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.assets.cache
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.csproj.AssemblyReference.cache
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+CAFE_Coffee_Day/CCD BusinessAccessLayer/obj/Debug/net8.0/CCD BusinessAccessLayer.GlobalUsings.g.cs
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/apphost
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/Cafe Coffee DAY  Billing App.AssemblyInfo.cs
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/Cafe Coffee DAY  Billing App.AssemblyInfoInputs.cache
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/Cafe Coffee DAY  Billing App.assets.cache
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/Cafe Coffee DAY  Billing App.csproj.AssemblyReference.cache
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/Cafe Coffee DAY  Billing App.GeneratedMSBuildEditorConfig.editorconfig
+CAFE_Coffee_Day/Cafe Coffee DAY  Billing App/obj/Debug/net8.0/Cafe Coffee DAY  Billing App.GlobalUsings.g.cs
+BankTransections/obj/BankTransections.csproj.nuget.dgspec.json
+BankTransections/obj/BankTransections.csproj.nuget.g.props
+BankTransections/obj/BankTransections.csproj.nuget.g.targets
+BankTransections/obj/project.assets.json
+BankTransections/obj/project.nuget.cache
+BankTransections/obj/project.packagespec.json
+BankTransections/obj/rider.project.model.nuget.info
+BankTransections/obj/rider.project.restore.info
+BankTransections/obj/Debug/net8.0/apphost
+BankTransections/obj/Debug/net8.0/BankTransections.AssemblyInfo.cs
+BankTransections/obj/Debug/net8.0/BankTransections.AssemblyInfoInputs.cache
+BankTransections/obj/Debug/net8.0/BankTransections.assets.cache
+BankTransections/obj/Debug/net8.0/BankTransections.csproj.AssemblyReference.cache
+BankTransections/obj/Debug/net8.0/BankTransections.GeneratedMSBuildEditorConfig.editorconfig
+BankTransections/obj/Debug/net8.0/BankTransections.GlobalUsings.g.cs
+BankTransections/.idea/.idea.BankTransections/.idea/.gitignore
+BankTransections/.idea/.idea.BankTransections/.idea/encodings.xml
+BankTransections/.idea/.idea.BankTransections/.idea/indexLayout.xml
+BankTransections/.idea/.idea.BankTransections/.idea/vcs.xml
+.idea/.gitignore
+.idea/encodings.xml
+.idea/indexLayout.xml
+.idea/vcs.xml
+BankTransections/obj/BankTransections.csproj.nuget.dgspec.json
+BankTransections/obj/BankTransections.csproj.nuget.g.props
+BankTransections/obj/BankTransections.csproj.nuget.g.targets
+BankTransections/obj/project.assets.json
+BankTransections/obj/project.nuget.cache
+BankTransections/obj/Debug/net8.0/BankTransections.AssemblyInfo.cs
+BankTransections/obj/Debug/net8.0/BankTransections.AssemblyInfoInputs.cache
+BankTransections/obj/Debug/net8.0/BankTransections.assets.cache
+BankTransections/obj/Debug/net8.0/BankTransections.csproj.AssemblyReference.cache
+BankTransections/obj/Debug/net8.0/BankTransections.GeneratedMSBuildEditorConfig.editorconfig
+BankTransections/obj/Debug/net8.0/BankTransections.GlobalUsings.g.cs

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cafe Coffee DAY  Billing App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bb648dca898d6680b024c9a267f896313580e907")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cafe Coffee DAY  Billing App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cafe Coffee DAY  Billing App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
